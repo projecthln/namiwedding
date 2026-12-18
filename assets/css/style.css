@@ -70,3 +70,68 @@ header{background:var(--vanilla);backdrop-filter:none;border-bottom:1px solid #e
 .monogram{font-family:var(--script)}
 nav a{color:var(--lagoon)}
 @media(max-width:560px){.hero{min-height:680px}.portrait-frame{height:310px}.hero h1{font-size:clamp(55px,13vw,82px)}.people h3{font-size:36px}}
+
+/* V2 — Vintage stationery meets fairytale garden */
+:root{--vanilla:#FFF7E6;--blush:#F7C8D3;--rose:#B46A72;--sage:#A8B58A;--mist:#A9B7C6;--lagoon:#2D3A47;--ink:#59434A;--paper:#FFFCF4}
+.opening{background:var(--sage);background-image:radial-gradient(ellipse at 50% 0%,#f8f3e3 0 13%,transparent 50%),linear-gradient(180deg,#a8b58a 0 55%,#8d9e7c 100%);padding-bottom:54px}
+.opening:before{content:"";position:absolute;inset:14px;border:1px solid #fff8;pointer-events:none}
+.opening:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 0% 100%,#71886d88,transparent 45%),radial-gradient(ellipse at 100% 90%,#71886d88,transparent 42%);pointer-events:none}
+.brand,.opening>.eyebrow,.hint{color:#fffdf4}
+.envelope-wrap{margin:12px auto 0;width:min(86vw,430px);height:300px}
+.envelope{height:238px;top:28px;filter:drop-shadow(0 22px 24px #35433355)}
+.back{background:#f8efdd;border:1px solid #ddcdb5}
+.letter{background:#fffdf5;border:1px solid #d9c7ac;outline:1px solid #fff;outline-offset:-7px;padding-top:30px}
+.letter:after{content:"";position:absolute;inset:12px;border:1px solid #ead9c4;pointer-events:none}
+.letter h1{position:relative;z-index:1}
+.letter small,.letter span,.letter b{position:relative;z-index:1}
+.left{background:#f0e3cf}.right{background:#fbf2e2}.bottom{background:#eadbc5}.flap{background:#fff4df}
+.seal{background:#9d4e5c;border:2px solid #d9b1a0;box-shadow:0 3px 8px #5c354055}
+.recipient{z-index:2;text-align:center;margin:0 auto 12px;color:#fffdf4;display:flex;flex-direction:column;gap:2px}
+.recipient small{font:9px var(--serif);letter-spacing:.18em}
+.recipient strong{font:28px var(--script);font-weight:400}
+.recipient span{font:10px var(--serif);letter-spacing:.12em}
+.opening .hint{margin-top:3px}
+.opening button{background:#fff8e9;color:#70444c;border:1px solid #fff}
+.signature{color:#fffdf4;margin-top:18px}
+.hero{min-height:760px;background:var(--vanilla);isolation:isolate;padding-top:100px}
+.hero:before{inset:18px 12px;border:1px solid #d7c5aa}
+.hero:after{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:42%;background:var(--mist);opacity:.42;clip-path:ellipse(85% 70% at 50% 0%)}
+.hero-landscape{position:absolute;z-index:-1;inset:0;overflow:hidden;pointer-events:none}
+.landscape-sun{position:absolute;top:8%;left:calc(50% - 60px);width:120px;height:120px;border-radius:50%;background:#f7c8d3;opacity:.55}
+.hero-landscape:before,.hero-landscape:after{content:"";position:absolute;bottom:0;width:75%;height:34%;background:var(--sage);border-radius:50% 50% 0 0;opacity:.42}
+.hero-landscape:before{left:-20%;transform:rotate(-8deg)}.hero-landscape:after{right:-20%;transform:rotate(8deg);background:#8fa58b}
+.landscape-swan{position:absolute;bottom:9%;left:13%;font-size:65px;color:#fff;opacity:.8}
+.hero .eyebrow{position:relative}
+.hero h2{font:500 clamp(26px,6vw,38px) var(--display);color:var(--lagoon);margin-top:6px}
+.hero h1{color:#8d4c5a;text-shadow:0 1px #fff9}
+.portrait-frame{height:340px;width:min(70vw,290px);border-radius:46% 46% 4px 4px;background:var(--blush);padding:9px;border:1px solid #c6a98d;outline:1px solid #fff;outline-offset:4px;clip-path:none}
+.portrait-inner{height:100%;width:100%;border:1px solid #fff;border-radius:45% 45% 2px 2px;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(180deg,#d9e3e5,#f4d5d6 60%,#a8b58a);color:#fff}
+.portrait-inner span{font:20px var(--display);letter-spacing:.08em;background:#fff9;padding:8px 12px;color:#654a50}
+.portrait-inner small{font:9px var(--sans);color:#654a50;margin-top:8px}
+.date{color:var(--rose)}
+.paper{position:relative;background:#fffdf5;border:1px solid #dfcdb5;outline:1px solid #f8eee0;outline-offset:5px;box-shadow:0 12px 30px #68544212}
+.paper:before{content:"";position:absolute;inset:9px;border:1px solid #eadcc9;pointer-events:none}
+.greeting,.story,.rsvp{padding:70px 34px}
+.greeting{border-top:0;border-bottom:0}
+.greeting:after,.story:after,.rsvp:after{content:"✿";position:absolute;right:22px;top:14px;color:var(--blush);font-size:26px}
+.couple{position:relative;background:var(--sage);padding-top:100px;padding-bottom:100px}
+.couple:before,.couple:after{content:"❧";position:absolute;color:#fff8;font:80px var(--display);top:10px}.couple:before{left:6%}.couple:after{right:6%}
+.section-ornament{font:38px var(--display);color:#fff8;margin-bottom:8px}
+.avatar{border-radius:48% 48% 4px 4px;outline:1px solid #fff;outline-offset:4px}
+.details{background:var(--mist);padding-top:100px;padding-bottom:100px}
+.date-card{border-radius:3px;outline:1px solid #fff;outline-offset:4px;position:relative}
+.events article,.venue,.countdown div{border-radius:3px}
+.gallery{background:var(--vanilla);padding-top:95px}
+.gallery:before{content:"";position:absolute;inset:0 0 45%;background:var(--blush);opacity:.38;clip-path:ellipse(90% 70% at 50% 0%)}
+.gallery-intro{font:10px var(--serif);letter-spacing:.22em;color:var(--rose);margin-bottom:8px}
+.tiles div{border:7px solid #fffdf5;outline:1px solid #e2d0bb;outline-offset:-2px}
+.tiles div:first-child{background:linear-gradient(145deg,#a8b58a,#d6dfc8)}
+.tiles div:nth-child(2){background:linear-gradient(145deg,#a9b7c6,#dce3e3)}
+.tiles div:nth-child(3){background:linear-gradient(145deg,#b46a72,#e5b8bf)}
+.rsvp{max-width:720px}
+.rsvp input,.rsvp select,.rsvp textarea{border-radius:2px;background:#fffefa}
+.wishes{background:var(--blush);padding-top:95px;padding-bottom:95px}
+blockquote{border-radius:2px;border-left:3px solid var(--rose)}
+footer{background:var(--lagoon);position:relative}
+footer:before{content:"";position:absolute;inset:14px;border:1px solid #fff5;pointer-events:none}
+@media(max-width:560px){.envelope-wrap{height:280px}.hero{min-height:700px}.portrait-frame{height:300px}.greeting,.story,.rsvp{padding:54px 22px}}
