@@ -9,3 +9,64 @@ body{font-family:var(--sans);font-size:15px;line-height:1.8}
 .letter h1{font-size:clamp(39px,10vw,53px)}
 .hero h1{font-size:clamp(60px,13vw,96px)}
 .people h3{font-size:39px}
+
+/* VISUAL RESET — Fairytale Garden, flat palette, clear type hierarchy */
+:root{--vanilla:#FFF7E6;--blush:#F7C8D3;--rose:#B46A72;--sage:#A8B58A;--mist:#A9B7C6;--lagoon:#2D3A47;--ink:#59434A;--paper:#FFFCF4;--serif:'Cinzel',Georgia,serif;--display:'Cormorant Garamond',Georgia,serif;--script:'Pinyon Script',cursive;--sans:'DM Sans',sans-serif}
+body{background:var(--vanilla);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.75}
+.opening{background:var(--sage);color:var(--lagoon)}
+.opening:after{display:none}
+.opening>.eyebrow,.brand{color:var(--lagoon)}
+.opening>.eyebrow,.hint,.brand small,.letter small,.letter span,.date,.eyebrow,.date-card small,.countdown small,nav a,.rsvp label,.rsvp form>small{font-family:var(--serif);letter-spacing:.12em}
+.envelope-wrap{width:min(84vw,410px);height:280px}
+.envelope{height:230px}
+.back{background:var(--vanilla);border:1px solid #e4d5bf}
+.left{background:#F3E8D5}.right{background:#FFF9EB}.bottom{background:#EADCC8}.flap{background:#FFF9EB}
+.letter{background:var(--paper);border:1px solid #d9c6b0;outline:4px solid #fff9ef;outline-offset:-9px}
+.letter h1,.hero h1,.people h3,.venue h3,footer h3{font-family:var(--script);font-weight:400}
+.letter h1{font-size:clamp(42px,10vw,56px)}
+.letter h1 i,.hero h1 i,footer h3 i{font-style:normal;color:var(--rose)}
+.seal{background:var(--rose);border-color:#e9c4bd}
+.guest,.signature,.script-link,footer>a{font-family:var(--script)}
+.guest{font-size:26px}
+.hint{color:var(--lagoon)}
+.hero{min-height:720px;background:var(--vanilla);padding-top:90px;padding-bottom:90px}
+.hero:before{content:"";position:absolute;inset:18px 12px;border:1px solid #d9c6ad;pointer-events:none}
+.hero h2,section h2,footer h2,.story h2,.greeting h2{font-family:var(--display);font-weight:500;letter-spacing:.025em;color:var(--lagoon)}
+.hero h2{font-size:clamp(27px,6vw,38px)}
+.hero h1{font-size:clamp(62px,14vw,100px);line-height:1.05;color:var(--rose);margin:8px 0 28px}
+.portrait-frame{width:min(70vw,290px);height:350px;clip-path:none;border-radius:48% 48% 5px 5px;background:var(--mist);border:10px solid var(--paper);outline:1px solid #cbb99f;outline-offset:5px;position:relative;color:var(--lagoon);font-family:var(--display);font-size:18px;text-shadow:none}
+.portrait-frame:before{content:"";position:absolute;inset:7px;border:1px solid #fff;border-radius:46% 46% 2px 2px;pointer-events:none}
+.portrait-frame span{position:relative;background:#fffaf0d9;padding:8px 12px}
+.date{color:var(--rose);font-size:10px}
+.paper{background:var(--paper);background-image:none;border:1px solid #e6d8c5;box-shadow:none}
+.greeting{border-top:5px solid var(--blush);border-bottom:5px solid var(--sage)}
+.couple{background:var(--sage);color:var(--lagoon)}
+.couple .eyebrow,.couple h2{color:var(--lagoon)}
+.avatar{background:var(--blush);color:var(--rose);border:6px solid var(--paper);outline:1px solid #7f9271}
+.avatar.second{background:var(--mist);color:var(--lagoon)}
+.people h3{font-size:42px;color:var(--lagoon)}
+.and{color:var(--rose)}
+.details{background:var(--mist);color:var(--lagoon)}
+.details .eyebrow,.details h2{color:var(--lagoon)}
+.date-card,.events article,.venue,.countdown div{background:var(--vanilla);border:1px solid #fff}
+.date-card strong{font-family:var(--display);color:var(--rose)}
+.events h3,.venue h3{color:var(--rose)}
+.gallery{background:var(--blush)}
+.gallery .eyebrow,.gallery h2{color:#75454c}
+.tiles div{font-family:var(--script);font-size:28px;text-shadow:none}
+.tiles div:first-child{background:var(--sage)}
+.tiles div:nth-child(2){background:var(--mist)}
+.tiles div:nth-child(3){background:var(--rose)}
+.rsvp{background:var(--paper)}
+button,.venue a{background:var(--rose);box-shadow:none}
+.wishes{background:var(--vanilla)}
+blockquote{background:#fffdf8;border:1px solid #e8d8c8;box-shadow:none}
+footer{background:var(--lagoon);color:var(--vanilla)}
+footer h2,footer h3,footer .eyebrow,footer>a{color:var(--vanilla)}
+footer h3{font-size:56px}
+footer h3 i{color:var(--blush)}
+footer small{color:#d7d6c8}
+header{background:var(--vanilla);backdrop-filter:none;border-bottom:1px solid #e7d8c5}
+.monogram{font-family:var(--script)}
+nav a{color:var(--lagoon)}
+@media(max-width:560px){.hero{min-height:680px}.portrait-frame{height:310px}.hero h1{font-size:clamp(55px,13vw,82px)}.people h3{font-size:36px}}
